@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link href="css/css.css" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="home.html">
+        <div class="navbar-pa"><span class="span-i"><i class="fa-solid fa-square up"></i><i
+              class="fa-solid fa-square down"></i></span>
+          <p>FindHome</p>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSearch">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSearch">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="home.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="property.html">Properties</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="buy.html">Buy</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="rent.html">Rent</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="agent.html">Agent</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+          <li><button type="button" class="btn btn-primary fw-bold" onclick="openView()">View Properties</button> </li>
+        </ul>
+
+
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid p-0">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="home-card">
+          <h2>Find Your Dream Home</h2>
+          <p>Explore a wide range of properties for sale and rent in your desired location.</p>
+          <form class="form1 d-flex" role="search">
+            <img src="images/search.png"><input class="form-control me-2" type="search"
+              placeholder=" Enter an address, neighborhood, city, or Zip code" aria-label="Search">
+            <button class="btn btn-primary text-white" type="button" onclick="openView()">Search</button>
+          </form>
+        </div>
+
+        <h4 class="home-h4">Featured Properties</h4>
+        <div class="home-card1">
+          <div class="home-card2" onclick="openProperty1()" style="cursor: pointer;">
+            <img src="images/Depth 7, Frame 1.jpg">
+            <h6>Luxury Home in the Hills</h6>
+            <div class="pa-div">
+              <p>5 beds</p><span>.</span>
+              <p>4 baths</p><span>.</span>
+              <p>4500 sq.ft</p>
+            </div>
+          </div>
+          <div class="home-card2">
+            <img src="images/Depth 7, Frame 2.jpg">
+            <h6>Cozy Apartment in the City</h6>
+            <div class="pa-div">
+              <p>2 beds</p><span>.</span>
+              <p>2 baths</p><span>.</span>
+              <p>1200 sq.ft</p>
+            </div>
+          </div>
+          <div class="home-card2">
+            <img src="images/Depth 7, Frame 3.jpg">
+            <h6>Family House with a Garden</h6>
+            <div class="pa-div">
+              <p>4 beds</p><span>.</span>
+              <p>3 baths</p><span>.</span>
+              <p>2800 sq.ft</p>
+            </div>
+          </div>
+        </div>
+
+        <h4 class="home-h4">Buy or Rent</h4>
+        <div class="home-card1">
+          <div class="home-card3">
+            <img src="images/Depth 7, Frame 4.jpg">
+            <h6>Buy</h6>
+            <p>Find your perfect home to buy</p>
+          </div>
+          <div class="home-card3">
+            <img src="images/Depth 7, Frame 5.jpg">
+            <h6>Rent</h6>
+            <p>Explore rental properties in your area</p>
+          </div>
+        </div>
+        <h4 class="home-h4">Why Choose Us?</h4>
+        <h2 class="home-h2">Your Trusted Real Estate Partner</h2>
+        <p class="home-pa">We are committed to providing exceptional service and helping yoy achieve your real estate goals.</p>
+         <div class="home-card1">
+          <div class="home-card4">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h6>Extensive Property Listings</h6>
+            <p>Access a vast database of properties for sale and rent, with detailed information and high-quality images.</p>
+          </div>
+          <div class="home-card4">
+            <i class="fa-solid fa-home"></i>
+            <h6>Expert Guidance</h6>
+            <p>Our experienced team of real estate professionals is here to assist you every step of the way.</p>
+          </div>
+          <div class="home-card4">
+            <i class="fa-solid fa-user-group"></i>
+            <h6>Trusted by Thousands</h6>
+            <p>Join our community of satisfied clients who have successfully found their dream homes with us  .</p>
+          </div>
+         </div>
+         <div class="home-card5">
+          <h2>Ready to Find Your Dream Home?</h2>
+          <p>Get in touch with our team today to start your property search.</p>
+          <button type="button" class="btn btn-primary" onclick="openContact()">Contact Us</button>
+         </div>
+      </div>
+    </div>
+  </div>
+<footer>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12">
+        <div class="foot-card">
+          <p>About Us</p>
+          <p>Careers</p>
+          <p>Terms of Service</p>
+          <p>Privacy Policy</p>
+        </div>
+        <div class="foot-card1">
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+        <div class="foot-card2">
+          <p>&copy; 2023 FindHome. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+        function openView(){
+            window.location.href="property.html";
+        }
+        function openContact(){
+          window.location.href="contact.html";
+        }
+        function openProperty1(){
+          window.location.href="property4.html";
+        }
+    </script>
+</body>
+
+</html>

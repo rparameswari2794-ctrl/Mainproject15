@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="css/css.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="home.html">
+                <div class="navbar-pa"><span class="span-i"><i class="fa-solid fa-square up"></i><i
+                            class="fa-solid fa-square down"></i></span>
+                    <p>FindHome</p>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSearch">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSearch">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="property.html">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="buy.html">Buy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rent.html">Rent</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="agent.html">Agent</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li><button type="button" class="btn btn-primary fw-bold" onclick="openView()">View
+                            Properties</button> </li>
+                </ul>
+
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <h3 class="prop-h3">Properties for Sale</h3>
+                <div class="pro-card">
+                    <button type="button" class="btn btn-outline">
+                        <p>Location<span><i class="fas fa-chevron-down"></i></span></p>
+                    </button>
+                    <button type="button" class="btn btn-outline">
+                        <p>Price Range<span><i class="fas fa-chevron-down"></i></span></p>
+                    </button>
+                    <button type="button" class="btn btn-outline">
+                        <p>Property Type<span><i class="fas fa-chevron-down"></i></span></p>
+                    </button>
+                    <button type="button" class="btn btn-outline">
+                        <p>Bedrooms<span><i class="fas fa-chevron-down"></i></span></p>
+                    </button>
+                    <button type="button" class="btn btn-outline">
+                        <p>Sort: Newest<span><i class="fas fa-chevron-down"></i></span></p>
+                    </button>
+                </div>
+                <div class="pro-card1">
+                    <div class="pro-card2" onclick="openProp()" style="cursor: pointer;">
+                        <img src="images/Depth 7, Frame 6.jpg">
+                        <h6>$6,75,000</h6>
+                        <div class="pa-div">
+                            <p>2 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>1200 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 7.jpg">
+                        <h6>$8,5,000</h6>
+                        <div class="pa-div">
+                            <p>3 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>1800 sq.ft</p>
+                        </div>
+
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 8.jpg">
+                        <h6>$12,00,000</h6>
+                        <div class="pa-div">
+                            <p>4 beds</p><span>.</span>
+                            <p>3 baths</p><span>.</span>
+                            <p>2500 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 9.jpg">
+                        <h6>$9,50,000</h6>
+                        <div class="pa-div">
+                            <p>3 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>2000 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 10.jpg">
+                        <h6>$11,00,000</h6>
+                        <div class="pa-div">
+                            <p>4 beds</p><span>.</span>
+                            <p>3 baths</p><span>.</span>
+                            <p>2800 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 11.jpg">
+                        <h6>$7,25,000</h6>
+                        <div class="pa-div">
+                            <p>2 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>1300 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 6.jpg">
+                        <h6>$6,75,000</h6>
+                        <div class="pa-div">
+                            <p>2 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>1200 sq.ft</p>
+                        </div>
+                    </div>
+                    <div class="pro-card2">
+                        <img src="images/Depth 7, Frame 7.jpg">
+                        <h6>$8,5,000</h6>
+                        <div class="pa-div">
+                            <p>3 beds</p><span>.</span>
+                            <p>2 baths</p><span>.</span>
+                            <p>1800 sq.ft</p>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="pro-card3">
+                    <p><i class="fas fa-chevron-left"></i></p>
+                    <span class="span1">1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <p><i class="fas fa-chevron-right"></i></p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="foot-card">
+                        <p>About Us</p>
+                        <p>Careers</p>
+                        <p>Terms of Service</p>
+                        <p>Privacy Policy</p>
+                    </div>
+                    <div class="foot-card1">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="foot-card2">
+                        <p>&copy; 2023 FindHome. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function openView(){
+            window.location.href="property.html";
+        }
+
+        function openProp(){
+            window.location.href="property1.html";
+        }
+        function openContact(){
+          window.location.href="contact.html";
+        }
+    </script>
+</body>
+
+</html>

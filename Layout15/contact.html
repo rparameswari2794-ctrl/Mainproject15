@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="css/css.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="home.html">
+                <div class="navbar-pa"><span class="span-i"><i class="fa-solid fa-square up"></i><i
+                            class="fa-solid fa-square down"></i></span>
+                    <p>FindHome</p>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSearch">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSearch">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="property.html">Properties</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="buy.html">Buy</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rent.html">Rent</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="agent.html">Agent</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li><button type="button" class="btn btn-primary fw-bold" onclick="openView()">View
+                            Properties</button> </li>
+                </ul>
+
+
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="contact-card">
+                    <h4>Contact Us</h4>
+                    <p>We're here to help. Reach out with any questions or inquiries.</p>
+                </div>
+                <div class="contact-card1">
+                    <p>Name</p>
+                    <input type="text" id="name" placeholder="Your name">
+                    <p>Email</p>
+                    <input type="email" id="email" placeholder="Your Email">
+                    <p>Phone</p>
+                    <input type="tel" id="phone" placeholder="Your Phone">
+                    <p>Message</p>
+                    <textarea id="message" name="message"></textarea>
+                    <button type="button" class="btn btn-primary" onclick="openAlert()">Submit</button>
+                    <p id="error"></p>
+                    <p id="success-alert">Our Team Members will reach you soon.</p>
+                </div>
+                <div class="contact-card2">
+                    <h5>Our Office</h5>
+                    <p>Visit us at our office or contact us via phone or email.</p>
+                    <div class="div-grid">
+                        <div><p>Address</p><span>123 Elm Street, Suite 456, Anytown, CA 91234</span></div>
+                        <div><p>Phone</p><span>(555) 123-4567</span></div>
+                        <div><p>Email</p><span>info@urbannest.com</span></div>
+                    </div>
+                </div>
+                <div class="contact-card3">
+                    <img src="images/map.png">
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="foot-card">
+                        <p>About Us</p>
+                        <p>Careers</p>
+                        <p>Terms of Service</p>
+                        <p>Privacy Policy</p>
+                    </div>
+                    <div class="foot-card1">
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <div class="foot-card2">
+                        <p>&copy; 2023 FindHome. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function openAlert(){
+            const success=document.getElementById("success-alert");
+            const errorElement=document.getElementById("error");
+            const name=document.getElementById("name").value.trim();
+            const email=document.getElementById("email").value.trim();
+            const phone=document.getElementById("phone").value.trim();
+            const message=document.getElementById("message").value.trim();
+
+            const emailpattern=/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            const phonepattern=/^\d{10}$/;
+
+            errorElement.innerHTML="";
+
+            if(name==="" || email==="" || phone==="" || message===""){
+            errorElement.innerHTML="All Fields are filled";
+            return;
+            }
+
+            if(!emailpattern.test(email)){
+                errorElement.innerHTML="Enter Valid Email";
+                return;
+            }
+            if(!phonepattern.test(phone)){
+                errorElement.innerHTML="Enter 10 digit Phone Number";
+                return;
+            }
+            success.style.display="flex";  
+
+            document.getElementById("name").value = "";
+            document.getElementById("email").value = "";
+            document.getElementById("phone").value = "";
+            document.getElementById("message").value = "";
+
+            setTimeout(()=>{
+              window.location.href="home.html";
+            },1000)
+            
+        }
+
+        function openView(){
+            window.location.href="property.html";
+        }
+        function openContact(){
+          window.location.href="contact.html";
+        }
+    </script>
+</body>
+
+</html>
